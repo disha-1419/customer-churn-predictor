@@ -32,7 +32,7 @@ Python, Pandas, NumPy, Scikit-learn, Matplotlib, Streamlit
 
 ## How to Run
 ```bash
-git clone https://github.com/<your-username>/customer-churn-predictor.git
+git clone https://github.com/disha-1419/customer-churn-predictor.git
 cd customer-churn-predictor
 pip install -r requirements.txt
 python train.py          # trains the models and saves the best one
@@ -55,4 +55,4 @@ streamlit run app.py     # opens the web app
 - Add SHAP explanations for individual predictions
 
 ## Author
-**Disha Choudhary** · B.Tech IT, VIT Vellore · [LinkedIn](https://www.linkedin.com/in/your-link)
+**Disha Choudhary** · B.Tech IT, VIT Vellore 
